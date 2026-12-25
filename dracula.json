@@ -1,0 +1,168 @@
+{
+  "id": "dracula",
+  "name": "Dracula",
+  "scheme": "dark",
+  "app": {
+    "accent": "#44475a",
+    "accent-foreground": "#f8f8f2",
+    "background": "#282a36",
+    "border": "#191a21",
+    "card": "#21222c",
+    "card-foreground": "#f8f8f2",
+    "chart-1": "#bd93f9",
+    "chart-2": "#8be9fd",
+    "chart-3": "#50fa7b",
+    "chart-4": "#ffb86c",
+    "chart-5": "#ff79c6",
+    "destructive": "#ff5555",
+    "foreground": "#f8f8f2",
+    "input": "#44475a",
+    "muted": "#343746",
+    "muted-foreground": "#6272a4",
+    "popover": "#21222c",
+    "popover-foreground": "#f8f8f2",
+    "primary": "#bd93f9",
+    "primary-foreground": "#282a36",
+    "ring": "#bd93f9",
+    "secondary": "#343746",
+    "secondary-foreground": "#f8f8f2",
+    "sidebar": "#21222c",
+    "sidebar-accent": "#44475a",
+    "sidebar-accent-foreground": "#f8f8f2",
+    "sidebar-border": "#191a21",
+    "sidebar-foreground": "#f8f8f2",
+    "sidebar-primary": "#bd93f9",
+    "sidebar-primary-foreground": "#282a36",
+    "sidebar-ring": "#bd93f9",
+    "tone-pass": "#50fa7b",
+    "tone-wait": "#ffb86c"
+  },
+  "terminal": {
+    "background": "#282a36",
+    "black": "#21222c",
+    "blue": "#bd93f9",
+    "brightBlack": "#6272a4",
+    "brightBlue": "#d6acff",
+    "brightCyan": "#a4ffff",
+    "brightGreen": "#69ff94",
+    "brightMagenta": "#ff92df",
+    "brightRed": "#ff6e6e",
+    "brightWhite": "#ffffff",
+    "brightYellow": "#ffffa5",
+    "cursor": "#f8f8f2",
+    "cursorAccent": "#282a36",
+    "cyan": "#8be9fd",
+    "foreground": "#f8f8f2",
+    "green": "#50fa7b",
+    "magenta": "#ff79c6",
+    "red": "#ff5555",
+    "selectionBackground": "#44475a",
+    "selectionForeground": "#f8f8f2",
+    "white": "#f8f8f2",
+    "yellow": "#f1fa8c"
+  },
+  "syntax": {
+    "annotation": {
+      "color": "#50fa7b"
+    },
+    "atom": {
+      "color": "#bd93f9"
+    },
+    "attributeName": {
+      "color": "#50fa7b"
+    },
+    "bool": {
+      "color": "#bd93f9"
+    },
+    "className": {
+      "color": "#8be9fd",
+      "italic": true
+    },
+    "comment": {
+      "color": "#6272a4",
+      "italic": true
+    },
+    "constant(variableName)": {
+      "color": "#bd93f9"
+    },
+    "definition(propertyName)": {
+      "color": "#f8f8f2"
+    },
+    "emphasis": {
+      "italic": true
+    },
+    "escape": {
+      "color": "#ff79c6"
+    },
+    "function(propertyName)": {
+      "color": "#50fa7b"
+    },
+    "function(variableName)": {
+      "color": "#50fa7b"
+    },
+    "heading": {
+      "color": "#bd93f9",
+      "bold": true
+    },
+    "invalid": {
+      "color": "#ff5555"
+    },
+    "keyword": {
+      "color": "#ff79c6"
+    },
+    "link": {
+      "color": "#8be9fd",
+      "underline": true
+    },
+    "literal": {
+      "color": "#bd93f9"
+    },
+    "namespace": {
+      "color": "#8be9fd"
+    },
+    "null": {
+      "color": "#bd93f9"
+    },
+    "number": {
+      "color": "#bd93f9"
+    },
+    "operator": {
+      "color": "#ff79c6"
+    },
+    "operatorKeyword": {
+      "color": "#ff79c6"
+    },
+    "processingInstruction": {
+      "color": "#6272a4",
+      "italic": true
+    },
+    "propertyName": {
+      "color": "#f8f8f2"
+    },
+    "punctuation": {
+      "color": "#f8f8f2"
+    },
+    "regexp": {
+      "color": "#f1fa8c"
+    },
+    "special(string)": {
+      "color": "#f1fa8c"
+    },
+    "strikethrough": {
+      "strikethrough": true
+    },
+    "string": {
+      "color": "#f1fa8c"
+    },
+    "strong": {
+      "bold": true
+    },
+    "tagName": {
+      "color": "#ff79c6"
+    },
+    "typeName": {
+      "color": "#8be9fd",
+      "italic": true
+    }
+  }
+}

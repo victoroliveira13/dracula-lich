@@ -1,0 +1,7 @@
+{
+  "name": "Dracula",
+  "version": "1.0.0",
+  "minLichVersion": "0.53.0",
+  "description": "A dark theme for lich, ported from the Dracula palette by Zeno Rocha. Covers the app, the terminal and syntax highlighting.",
+  "author": "victoroliveira13"
+}
